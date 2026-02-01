@@ -1,0 +1,11 @@
+# Ignore Python cache / temp
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Ignore folders not needed for submission
+code_along/
+guide/
+instruction/
+lecture_/

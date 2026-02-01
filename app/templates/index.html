@@ -1,0 +1,23 @@
+<!-- app/templates/index.html -->
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Grimm LM Demo</title>
+</head>
+<body>
+    <h1>Grimms' Fairy Tales Language Model</h1>
+
+    <form method="post">
+        <label for="prompt">Enter prompt:</label><br>
+        <input type="text" id="prompt" name="prompt" size="80"
+               value="{{ prompt|e }}" />
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if generated %}
+        <h2>Continuation</h2>
+        <p><b>{{ prompt }}</b> {{ generated }}</p>
+    {% endif %}
+</body>
+</html>
